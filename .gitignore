@@ -1,0 +1,7 @@
+# Extra ignores for the OpenWrt SDK build tree (the SDK also ships its own .gitignore)
+
+openwrt14.07-SDK-MT7621/dl/
+openwrt14.07-SDK-MT7621/*.log
+openwrt14.07-SDK-MT7621/*.gz
+openwrt14.07-SDK-MT7621/.config
+openwrt14.07-SDK-MT7621/.config.old
