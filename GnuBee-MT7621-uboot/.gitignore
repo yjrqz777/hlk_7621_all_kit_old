@@ -1,7 +1,7 @@
 *.orig
 *.o
 *.a
-u-boot*
+# u-boot*
 .depend
 .config
 .menuconfig.log
@@ -13,3 +13,4 @@ tools/mkimage
 *~
 *.old
 tags
+/build
